@@ -18,7 +18,7 @@ public class BootstrapUtil {
     public static String getBoostrapVersion() throws IOException {
 
         if (!StringUtils.hasText(bootstrapVersion)) {
-            URL resource = BootstrapUtil.class.getResource("/META-INF/maven/org.webjars/bootstrap/pom.properties");
+            URL resource = BootstrapUtil.class.getResource("/META-INF/maven/org.webjars.npm/bootstrap/pom.properties");
 
             Properties properties = new Properties();
             try (InputStream in = resource.openStream()) {

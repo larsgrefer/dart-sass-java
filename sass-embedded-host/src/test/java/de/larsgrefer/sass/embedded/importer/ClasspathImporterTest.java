@@ -46,7 +46,7 @@ class ClasspathImporterTest {
         InboundMessage.ImportResponse.ImportSuccess success = classpathImporter.handleImport(newUrl);
         assertThat(success).isNotNull();
 
-        assertThat(success.getContents()).contains("@import");
+        assertThat(success.getContents()).contains("@forward");
     }
 
     @Test

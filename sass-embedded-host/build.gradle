@@ -32,7 +32,7 @@ dependencies {
 
     testCompileOnly 'org.jetbrains:annotations:26.1.0'
 
-    testRuntimeOnly 'org.webjars:bootstrap:5.3.8'
+    testRuntimeOnly 'org.webjars.npm:bootstrap:6.0.0-alpha.2'
 }
 
 tasks.named("processResources", ProcessResources) {

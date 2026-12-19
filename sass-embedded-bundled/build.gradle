@@ -6,10 +6,6 @@ plugins {
 
 description = "SASS Embedded Bundled Compilers"
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(11)
-
-compileJava.options.release.set(8)
-
 configurations {
     sassEmbedded
 }

@@ -8,10 +8,6 @@ plugins {
 
 description = "SASS Embedded Host"
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(11)
-
-compileJava.options.release.set(8)
-
 dependencies {
     api project(":sass-embedded-protocol")
     api project(":sass-embedded-bundled")
